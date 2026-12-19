@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Happy Birthday Mehak ❤️</title>
+
+   <style>
+      * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+      }
+
+      body {
+         background: #10070c;
+         color: #fff;
+         font-family: Georgia, serif;
+         overflow-x: hidden;
+      }
+
+      #lockScreen {
+         position: fixed;
+         inset: 0;
+         z-index: 1000;
+         background: radial-gradient(circle, #57162e, #10070c);
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         padding: 20px;
+         text-align: center;
+      }
+
+      .lockBox {
+         width: 100%;
+         max-width: 400px;
+         padding: 40px 25px;
+         border: 1px solid #c49a55;
+         border-radius: 25px;
+         background: #190c14;
+         box-shadow: 0 0 40px #a52c4c44;
+      }
+
+      .lockBox h1 {
+         color: #e4bb79;
+         margin-bottom: 20px;
+      }
+
+      input {
+         width: 100%;
+         padding: 14px;
+         border-radius: 30px;
+         border: 1px solid #c49a55;
+         background: #10070c;
+         color: white;
+         text-align: center;
+         margin: 15px 0;
+      }
+
+      button {
+         border: none;
+         padding: 13px 25px;
+         border-radius: 30px;
+         background: linear-gradient(45deg, #a72e4d, #d5a55e);
+         color: white;
+         cursor: pointer;
+         font-size: 15px;
+         margin: 8px;
+      }
+
+      #website {
+         display: none;
+      }
+
+      header {
+         min-height: 100vh;
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         align-items: center;
+         text-align: center;
+         padding: 25px;
+         background:
+            radial-gradient(circle at top, #612039, transparent 65%),
+            linear-gradient(#160a12, #10070c);
+      }
+
+      .small {
+         color: #d5aa6a;
+         letter-spacing: 5px;
+         font-size: 12px;
+      }
+
+      header h1 {
+         font-size: clamp(42px, 9vw, 85px);
+         color: #e8c58a;
+         margin: 25px 0;
+         text-shadow: 0 0 25px #c58b65;
+      }
+
+      header p {
+         color: #e7cdd5;
+         font-size: 18px;
+      }
+
+      section {
+         padding: 85px 20px;
+         text-align: center;
+         max-width: 1000px;
+         margin: auto;
+      }
+
+      section h2 {
+         font-size: clamp(30px, 6vw, 48px);
+         color: #e3b878;
+         margin-bottom: 25px;
+      }
+
+      section p {
+         color: #e2cbd3;
+         line-height: 1.9;
+         font-size: 17px;
+      }
+
+      .card {
+         background: linear-gradient(145deg, #27121e, #160b12);
+         border: 1px solid #79503f;
+         border-radius: 20px;
+         padding: 35px 22px;
+         margin: 25px auto;
+         max-width: 700px;
+      }
+
+      #photo {
+         width: 100%;
+         max-width: 400px;
+         height: 450px;
+         object-fit: cover;
+         border-radius: 20px;
+         border: 2px solid #d4a65f;
+         box-shadow: 0 0 30px #b47a5233;
+      }
+
+      .photoName {
+         margin: 15px;
+         color: #d9b77d;
+      }
+
+      .envelope {
+         cursor: pointer;
+         font-size: 75px;
+         margin: 25px;
+         transition: .3s;
+      }
+
+      .envelope:hover {
+         transform: scale(1.1);
+      }
+
+      #letter {
+         display: none;
+         text-align: left;
+         line-height: 2;
+         color: #ead3db;
+      }
+
+      .cake {
+         font-size: 100px;
+         animation: float 2s infinite ease-in-out;
+      }
+
+      @keyframes float {
+         50% {
+            transform: translateY(-12px);
+         }
+      }
+
+      footer {
+         padding: 50px 20px;
+         text-align: center;
+         color: #c49a55;
+      }
+
+      .rose {
+         position: fixed;
+         top: -30px;
+         color: #d18a9e;
+         pointer-events: none;
+         animation: fall linear infinite;
+         z-index: 5;
+      }
+
+      @keyframes fall {
+         to {
+            transform: translateY(110vh) rotate(360deg);
+         }
+      }
+   </style>
+</head>
+
+<body>
+
+   <!-- PASSWORD LOCK -->
+   <div id="lockScreen">
+      <div class="lockBox">
+         <div style="font-size:55px">🔐</div>
+         <h1>A Little Surprise</h1>
+         <p>Enter the secret password</p>
+
+         <input type="password" id="password" placeholder="Enter Password">
+
+         <button onclick="unlock()">Open Surprise ❤️</button>
+         <p id="error" style="color:#e58b9d"></p>
+      </div>
+   </div>
+
+   <div id="website">
+
+      <header>
+         <div class="small">A SPECIAL DAY • 2026</div>
+         <h1>Happy Birthday<br>Mehak ❤️</h1>
+         <p>A beautiful day for a beautiful soul.</p>
+         <button onclick="document.getElementById('intro').scrollIntoView({behavior:'smooth'})">
+            Discover Your Surprise ↓
+         </button>
+      </header>
+
+      <section id="intro">
+         <h2>Dear Mehak love 🌹</h2>
+         <div class="card">
+            <p>Today is not just another day. Today is a celebration of someone special. May your life always be filled
+               with happiness, beautiful memories and endless reasons to smile.
+            </p>
+         </div>
+      </section>
+
+      <section>
+         <h2>A Little Music 🎵</h2>
+         <div class="card">
+            <p>A special melody for your special day.</p>
+
+            <audio id="music" loop>
+               <source src="birthday.mp3">
+            </audio>
+
+            <button onclick="toggleMusic()" id="musicBtn">
+               ▶ Play Music
+            </button>
+         </div>
+      </section>
+
+      <section>
+         <h2>Beautiful Memories 📸</h2>
+         <div class="card">
+
+            <img id="photo" src="photo1.jpeg" alt="Mehak's memory">
+    <br>
+    
+            <img id="photo" src="photo2.jpeg" alt="Mehak's memory">
+
+         
+
+          
+            <p style="margin-top:20px">
+               thank you mara life ma aana ka leya
+            </p>
+         </div>
+      </section>
+
+      <section>
+         <h2>A Letter For You 💌</h2>
+         <div class="card">
+            <div class="envelope" onclick="openLetter()">💌</div>
+            <p>Tap the envelope to open your letter.</p>
+
+            <div id="letter">
+               <h3 style="color:#d9b77d">Dear Mehak,</h3>
+               <p>
+                  ｡ﾟﾟ･｡･ﾟﾟ｡
+                  　ﾟ。 L　｡ﾟHappy
+                  　　ﾟ･｡･ﾟ
+                  ｡ﾟﾟ･｡･ﾟﾟ｡
+                  ﾟ。 O　｡ﾟBirthday
+                  　ﾟ･｡･ﾟ
+                  　｡ﾟﾟ･｡･ﾟﾟ｡
+                  　ﾟ。 V　｡ﾟTo MY❤️
+                  　　ﾟ･｡･ﾟ
+                  ｡ﾟﾟ･｡･ﾟﾟ｡
+                  ﾟ。 E　｡ﾟCutieeeee😩❤️
+                  　ﾟ･｡･ﾟ
+
+                  /\__/\
+                  (=•ㅅ•=)
+                  (つ♡⊂)∫
+                  U--U
+                  🌹💕❤️🌸⋆.˚🦋༘⋆🧸🌹
+                  کچھ لوگ ہوتے ہیں پیار کے قابل
+                  پیار کے قابل، فقط پیار کے قابل
+                  🌹💕❤️🌸⋆.˚🦋༘⋆🧸🌹
+                  ° 　. ● . ★ ° . *　　　°　.　°☆
+                  　. * ● ¸ . 　　　★ 　° :●. 　 *
+                  °☆ 　. * ● ¸ . 　　　★ 　𝗠𝗮𝗻𝘆 𝗺𝗮𝗻𝗵 𝗵𝗮𝗽𝗽𝘆
+                                                               𝗿𝗲𝘁𝘂𝗿𝗻𝘀 𝗼𝗳 𝘁𝗵𝗲 𝗱𝗮𝘆>>>
+                  ° :. 　 * • ○ ° ★　 .　 * 　.　
+                  　★　　　　. 　 ° 　.  . 　    ★　 　　 ¸
+                  🌹💕❤️🌸⋆.˚🦋༘⋆🧸🌹
+                  & 𝗬𝗼𝘂 𝗮𝗿𝗲 𝘁𝗵𝗮𝘁 𝗸𝗶𝗻𝗱𝗮 𝗽𝗲𝗿𝘀𝗼𝗻 𝗧𝗵𝗮𝘁 𝗗𝗲𝘀𝗲𝗿𝘃𝗲
+                  𝗬𝗢𝗨 𝗮𝗿𝗲 𝗮 "𝘁𝗿𝘂𝗲 𝗖𝗼𝗺𝗽𝗮𝗻𝗶𝗼𝗻 𝗜 𝘄𝗶𝘀𝗵 𝘆𝗼𝘂 𝗮 𝗩𝗲𝗿𝘆 𝗛𝗮𝗽𝗽𝘆
+                  𝗕𝗶𝗿𝘁𝗵𝗱𝗮𝘆 𝗠𝘆 𝗟𝗼𝘃𝗲
+                  𝗟𝗼𝘃𝗲 𝗬𝗼𝘂 𝘀𝗼 𝗺𝘂𝗰𝗵>>>❤️💗🤭🇮 🇱 🇾 🇸 🇲 🖇️🫶🙈𝗬𝗮𝗿𝗿 𝗯𝗮𝗰𝗵𝗮𝗮𝗮𝗮<>
+                     <>
+                        <>
+                           <>
+                              <>3❤️
+                                 🌹💕❤️🌸⋆.˚🦋༘⋆🧸🌹
+                                 ہ تو ایک رسمی جہاں ورنہ چاند کی بھی کہاں سالگرہ ہوتی﹏🥺✨❤️🌸🦋🌎🤌🏻😫<< تیری زندگی کے
+                                    سبھی دن مبارک ہو🤍⛓️ میرے یار تو جو جنم دن مبارک ہو!!<<🌜🌎🤌🏻🫀✨🩷👅 اللہ تعالی
+                                    تمہیں دنیا کی ہر خوشی دے تمہاری نصیب اچھا کرے امین ثم امین ∆\\>>✨♥️🌸میری پیاری سی
+                                    جان کو HAPPY BIRTHDay
+                                    🌹💕❤️🌸⋆.˚🦋༘⋆🧸🌹
+                                    🔏🌍_____________ 🦋😊❤️🤍
+                                    ...... Tum meri ho....... ✨💫🌼❤️
+                                    ....... zindagi. .ho.......... ✨💫🌼❤️
+                                    ......... Puri dunya ho........ ✨💫🌼❤️
+                                    ........... jiger ka tukra ho...... ✨💫🌼❤️
+                                    ............. Meri jan ka tota ho... ✨💫🌼❤️
+                                    ............... Mera sb kuch ho........ ✨💫🌼❤️
+                                    .............I miss you every time...... ✨💫🌼❤️
+                                    ..........I Love complete life................ ✨💫🌼❤️
+                                    ...... I hug you complete life................. ✨💫🌼❤️
+                                    .. May bs ap se pyaar krti hu>>>>✨💫🌼❤️
+                                    👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻👇🏻✨💫🌼❤️
+                                    💝💫🌍_________🌍🥀🌍________🌍🥀
+                                    _Happiest Birthday To My Whole World.🎂🌎 Happy Birthday To My long time
+                                    Bestfriend,✨My Solumate,My Loving, Caring And Understable Person🫶🏻.I Could Never
+                                    Forget Our Frndship And Enchanting Memories🥺.God Bless You!♥️ Enjoy Your Day And
+                                    Keep smiling😊.I AM Thankful For Every Moment.✨I Wish Ever Happiness Never End
+                                    You.💫You are my happiness❤️.You are the most beautiful person in my heart and my
+                                    Life🫶🏻I love you so much meri Jaan🥺❤️🌎 Thanks for everything.... Thanks for
+                                    being in my Life Thanks for showing my love cause no one really showed me that me
+                                    before in a Friendship 🥲, Thanks for caring thanks for still being with me during a
+                                    good and bad times...💖 I am so scared of losing You😢💔. I hate it whenever we
+                                    don't talk to each other cause I'd miss you and so much, you make me so happy💓,My
+                                    love🫀,My Beautiful😍,My cutiee❤️,My happiness😘,I feel so lucky to have you as my
+                                    Best✨.I am so happy to come into my life♥️ Enjoy a very special day you truly
+                                    deserve it💫 Success in every walk✨.Keep smiling😊 here's to achieving big dreams
+                                    and accomplishing goals together❤️_ _Happiest Birthday meri Jaan♥️ I am so thankful
+                                    for you being in my life❣️I am very glad to get to spend the whole day with you! I
+                                    hope your birthday is everything you want it to be, and so much more🤗 God has bless
+                                    me so many things in my life but the most has been you😘Thank you for opening your
+                                    mind and soul❣️I hope you stay in my life forever❤️ I am blessed to call you my
+                                    buddy 👩‍❤️‍💋‍👩. Your true friendship means everything to me❤‍🔥 I just want you
+                                    to know that you are special to me. I hope that this year brings you everything that
+                                    you hope will it💞.May all true wishes come true with Allah Grace and you have
+                                    another year of your Life full of laughter and🥺💓🫶🏻 once again.._ *Happyyyyyy❤️*
+                                    *Birrrrrrrrrrrrr💖* *Thhhhhhhh💙* *Dayyyyyyyy🧡* 🫶🏻🥺❤️🌎 _Happy Birthday To my
+                                    loving friend! You are one person in my life that I will cherish to the end of
+                                    time❤️🌎So many secret and confidences we have shared together there is no one else
+                                    that know me better than you do😍❤️I shall always be grateful that I was blessed
+                                    with someone as special as you in my life .you are my soul sister and best friend
+                                    forever Dear Best buddy 😘😍
+               </p>
+               <p>i love you😘 ❤️</p>
+            </div>
+         </div>
+      </section>
+
+      <section>
+         <h2>Make A Wish 🎂</h2>
+         <div class="card">
+            <div class="cake">🎂</div>
+            <p>
+               Close your eyes, make a beautiful wish
+               and welcome another wonderful year!
+            </p>
+            <button onclick="celebrate()">Celebrate 🎉</button>
+            <p id="celebration"></p>
+         </div>
+      </section>
+
+      <section>
+         <h2>One Last Thing ❤️</h2>
+         <div class="card">
+            <p>
+               May your smile never fade,
+               may your dreams come true,
+               and may life always surprise you
+               with beautiful moments.
+            </p>
+            <h2 style="margin-top:25px">Happy Birthday Mehak!</h2>
+            <p>With lots of best wishes 🌹</p>
+         </div>
+      </section>
+
+      <footer>
+         Made With Love ❤️<br>
+         A Birthday Surprise For my love
+      </footer>
+
+   </div>
+
+   <script>
+
+      // PASSWORD
+      const WEBSITE_PASSWORD = "1432";
+
+      function unlock() {
+         const entered = document.getElementById("password").value;
+
+         if (entered === WEBSITE_PASSWORD) {
+            document.getElementById("lockScreen").style.display = "none";
+            document.getElementById("website").style.display = "block";
+            startRoses();
+         } else {
+            document.getElementById("error").textContent =
+               "Incorrect password. Try again!";
+         }
+      }
+
+      // MUSIC
+      const music = document.getElementById("music");
+      const musicBtn = document.getElementById("musicBtn");
+
+      function toggleMusic() {
+         if (music.paused) {
+            music.play().then(() => {
+               musicBtn.textContent = "⏸ Pause Music";
+            }).catch(() => {
+               alert("Please check your music data.");
+            });
+         } else {
+            music.pause();
+            musicBtn.textContent = "▶ Play Music";
+         }
+      }
+
+      // PHOTOS
+      const photos = [
+         "data:image/jpeg;base64,PASTE_IMAGE_BASE64_HERE",
+
+         // Add another image:
+         // "data:image/jpeg;base64,PASTE_SECOND_IMAGE_BASE64_HERE",
+      ];
+
+      let currentPhoto = 0;
+
+      function showPhoto() {
+         document.getElementById("photo").src = photos[currentPhoto];
+         document.getElementById("photoCount").textContent =
+            "Memory " + (currentPhoto + 1) + " / " + photos.length;
+      }
+
+      function nextPhoto() {
+         currentPhoto = (currentPhoto + 1) % photos.length;
+         showPhoto();
+      }
+
+      function previousPhoto() {
+         currentPhoto =
+            (currentPhoto - 1 + photos.length) % photos.length;
+         showPhoto();
+      }
+
+      // LETTER
+      function openLetter() {
+         const letter = document.getElementById("letter");
+
+         if (letter.style.display === "block") {
+            letter.style.display = "none";
+         } else {
+            letter.style.display = "block";
+         }
+      }
+
+      // CELEBRATION
+      function celebrate() {
+         document.getElementById("celebration").textContent =
+            "🎉 Happy Birthday Mehak! 🎉";
+      }
+
+      // FALLING ROSES + HEARTS ❤️🌹
+      function startRoses() {
+         setInterval(() => {
+            const item = document.createElement("div");
+
+            item.className = "rose";
+
+            const emojis = ["🌹", "❤️", "💗", "💕", "💖"];
+            item.textContent = emojis[
+               Math.floor(Math.random() * emojis.length)
+            ];
+
+            item.style.left = Math.random() * 100 + "vw";
+            item.style.animationDuration = (4 + Math.random() * 5) + "s";
+            item.style.fontSize = (15 + Math.random() * 20) + "px";
+
+            document.body.appendChild(item);
+
+            setTimeout(() => item.remove(), 9000);
+         }, 500);
+      }
+
+   </script>
+</body>
+
+</html>
